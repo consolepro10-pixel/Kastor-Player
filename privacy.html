@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Kastor Player</title>
+<style>
+    :root {
+        --bg-color: #0f172a;
+        --card-bg: #1e293b;
+        --text-color: #e2e8f0;
+        --accent-color: #3b82f6;
+        --heading-color: #60a5fa;
+    }
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+    }
+    .container {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+    .card {
+        background-color: var(--card-bg);
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+    }
+    h1 {
+        color: var(--heading-color);
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    .last-updated {
+        text-align: center;
+        color: #94a3b8;
+        font-size: 0.9rem;
+        margin-bottom: 40px;
+    }
+    h2 {
+        color: var(--heading-color);
+        font-size: 1.25rem;
+        margin-top: 30px;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 10px;
+    }
+    p, ul {
+        margin-bottom: 15px;
+        font-size: 0.95rem;
+    }
+    ul {
+        padding-left: 20px;
+    }
+    li {
+        margin-bottom: 8px;
+    }
+    a {
+        color: var(--accent-color);
+        text-decoration: none;
+        transition: color 0.2s;
+    }
+    a:hover {
+        color: #93c5fd;
+        text-decoration: underline;
+    }
+    .badge {
+        display: inline-block;
+        background: #334155;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        color: #cbd5e1;
+        font-family: monospace;
+    }
+    .alert-box {
+        background-color: rgba(239, 68, 68, 0.1);
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        padding: 15px;
+        border-radius: 8px;
+        margin: 20px 0;
+        color: #fca5a5;
+    }
+    .link-list {
+        margin-top: 10px;
+        background: #253146;
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 0.9rem;
+    }
+    .footer {
+        text-align: center;
+        margin-top: 40px;
+        padding-bottom: 20px;
+        color: #64748b;
+        font-size: 0.85rem;
+    }
+    /* RTL Support */
+    body.rtl {
+        direction: rtl;
+        text-align: right;
+    }
+    body.rtl ul {
+        padding-right: 20px;
+        padding-left: 0;
+    }
+    body.rtl h1, body.rtl .last-updated, body.rtl .footer {
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card" id="content"></div>
+    <div class="footer">
+        &copy; 2026 Kastor Player. All rights reserved.
+    </div>
+</div>
+
+<script>
+const lang = navigator.language || navigator.userLanguage;
+const content = document.getElementById("content");
+const date = new Date().toLocaleDateString();
+
+// --- Arabic Content ---
+const arContent = `
+    <h1>سياسة الخصوصية</h1>
+    <div class="last-updated">آخر تحديث: ${date}</div>
+    
+    <p>شكراً لاستخدامك تطبيق <strong>Kastor Player</strong>. توضح سياسة الخصوصية هذه كيفية جمع واستخدام وحماية معلوماتك عند استخدام تطبيقنا.</p>
+
+    <div class="alert-box">
+        <strong>إخلاء مسؤولية قانوني هام:</strong><br>
+        تطبيق Kastor Player هو مجرد مشغل وسائط (Media Player). نحن <strong>لا نقدم</strong>، <strong>لا نستضيف</strong>، و <strong>لا نبيع</strong> أي محتوى أو قوائم تشغيل. المستخدم هو المسؤول الوحيد عن المحتوى الذي يقوم بإدخاله وتشغيله في التطبيق.
+    </div>
+
+    <h2>1. البيانات التي نجمعها (مكتبات الطرف الثالث)</h2>
+    <p>نحن لا نجمع أي بيانات شخصية مباشرة. ومع ذلك، نستخدم خدمات طرف ثالث موثوقة والتي تمتلك سياسات خصوصية خاصة بها:</p>
+    
+    <h3>أ. Google AdMob (الإعلانات)</h3>
+    <p>يستخدم التطبيق AdMob لعرض الإعلانات. قد تقوم Google بجمع "معرف الإعلانات" وعنوان IP لتحسين الإعلانات.</p>
+    <div class="link-list">
+        🔗 روابط مهمة:<br>
+        • <a href="https://policies.google.com/technologies/ads" target="_blank">كيف تدير Google الإعلانات</a><br>
+        • <a href="https://policies.google.com/technologies/partner-sites" target="_blank">كيف تستخدم Google البيانات من التطبيقات</a>
+    </div>
+
+    <h3>ب. Firebase (التحليلات والأخطاء)</h3>
+    <p>نستخدم Google Firebase (Crashlytics & Analytics) لاكتشاف الأعطال وتحسين التطبيق.</p>
+    <div class="link-list">
+        🔗 روابط مهمة:<br>
+        • <a href="https://firebase.google.com/policies/analytics" target="_blank">سياسة خصوصية Google Analytics for Firebase</a><br>
+        • <a href="https://firebase.google.com/support/privacy" target="_blank">الخصوصية والأمان في Firebase</a>
+    </div>
+
+    <h2>2. البيانات المخزنة محلياً (ExoPlayer)</h2>
+    <p>لضمان عمل التطبيق، يتم تخزين البيانات التالية <strong>على جهازك فقط</strong>:</p>
+    <ul>
+        <li>روابط القنوات والفيديوهات (URLs).</li>
+        <li>إعدادات الاتصال (User-Agent, Cookies, DRM Keys).</li>
+    </ul>
+    <p>نحن لا نمتلك أي خوادم (Servers) ولا يمكننا الوصول إلى هذه البيانات.</p>
+
+    <h2>3. حقوق المستخدم وحذف البيانات</h2>
+    <p>وفقاً للقوانين الدولية وسياسات Google Play:</p>
+    <ul>
+        <li>يمكنك <strong>إعادة تعيين معرف الإعلانات</strong> من إعدادات هاتفك (الإعدادات > Google > الإعلانات).</li>
+        <li>لحذف البيانات المخزنة محلياً، يمكنك ببساطة <strong>مسح بيانات التطبيق</strong> أو إلغاء تثبيته، حيث لا توجد لدينا أي خوادم تحتفظ ببياناتك.</li>
+    </ul>
+
+    <h2>4. الصلاحيات المطلوبة</h2>
+    <ul>
+        <li><strong>الإنترنت:</strong> لتشغيل الروابط والإعلانات.</li>
+        <li><strong>الشبكة:</strong> لفحص حالة الاتصال.</li>
+    </ul>
+
+    <h2>5. التغييرات على السياسة</h2>
+    <p>نحتفظ بالحق في تعديل هذه السياسة. سيتم نشر أي تغييرات في هذه الصفحة.</p>
+
+    <h2>6. القوانين المنظمة</h2>
+    <p>تخضع هذه السياسة لقوانين الجمهورية الجزائرية الديمقراطية الشعبية.</p>
+
+    <h2>7. اتصل بنا</h2>
+    <p>لأي استفسار:</p>
+    <p><a href="mailto:console.pro10@gmail.com">console.pro10@gmail.com</a></p>
+`;
+
+// --- English Content ---
+const enContent = `
+    <h1>Privacy Policy</h1>
+    <div class="last-updated">Last Updated: ${date}</div>
+
+    <p>Thank you for using <strong>Kastor Player</strong>. This Privacy Policy explains how we collect, use, and protect your information.</p>
+
+    <div class="alert-box">
+        <strong>Important Legal Disclaimer:</strong><br>
+        Kastor Player is strictly a media player application. We <strong>DO NOT provide</strong>, <strong>DO NOT host</strong>, and <strong>DO NOT sell</strong> any content or playlists. The user is solely responsible for the content they input.
+    </div>
+
+    <h2>1. Data Collection (Third-Party Services)</h2>
+    <p>We do not directly collect personal data. However, we use trusted third-party services that have their own privacy policies:</p>
+    
+    <h3>A. Google AdMob (Advertising)</h3>
+    <p>We use AdMob to serve ads. Google may collect Advertising IDs and IP addresses to provide relevant ads.</p>
+    <div class="link-list">
+        🔗 Official Links:<br>
+        • <a href="https://policies.google.com/technologies/ads" target="_blank">How Google manages ads</a><br>
+        • <a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses data when you use our partners' apps</a>
+    </div>
+
+    <h3>B. Firebase (Analytics & Stability)</h3>
+    <p>We use Google Firebase (Crashlytics & Analytics) to detect crashes and improve app performance.</p>
+    <div class="link-list">
+        🔗 Official Links:<br>
+        • <a href="https://firebase.google.com/policies/analytics" target="_blank">Google Analytics for Firebase Policy</a><br>
+        • <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy and Security in Firebase</a>
+    </div>
+
+    <h2>2. Locally Stored Data (ExoPlayer)</h2>
+    <p>To function effectively, the following data is stored <strong>locally on your device only</strong>:</p>
+    <ul>
+        <li>Stream URLs and Playlists.</li>
+        <li>Connection headers (User-Agent, Cookies, DRM Keys).</li>
+    </ul>
+    <p>We do not own servers and have absolutely no access to this data.</p>
+
+    <h2>3. User Rights & Data Deletion</h2>
+    <p>In compliance with international regulations and Google Play policies:</p>
+    <ul>
+        <li>You can <strong>reset your Advertising ID</strong> via your device settings (Settings > Google > Ads).</li>
+        <li>To delete locally stored data, simply <strong>clear the app data</strong> or uninstall the application. We do not hold any user data on external servers.</li>
+    </ul>
+
+    <h2>4. Required Permissions</h2>
+    <ul>
+        <li><strong>Internet:</strong> To stream content and load ads.</li>
+        <li><strong>Network State:</strong> To check connectivity.</li>
+    </ul>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We reserve the right to update this policy. Changes will be posted here.</p>
+
+    <h2>6. Governing Law</h2>
+    <p>This policy is governed by the laws of Algeria.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>For inquiries:</p>
+    <p><a href="mailto:console.pro10@gmail.com">console.pro10@gmail.com</a></p>
+`;
+
+if (lang.startsWith("ar")) {
+    document.documentElement.lang = "ar";
+    document.body.classList.add("rtl");
+    content.innerHTML = arContent;
+} else {
+    document.documentElement.lang = "en";
+    content.innerHTML = enContent;
+}
+</script>
+
+</body>
+</html>
